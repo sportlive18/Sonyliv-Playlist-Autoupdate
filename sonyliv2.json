@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "Sony Live Matches API",
-  "last_updated": "05-12-2026 22:44",
+  "last_updated": "05-12-2026 23:04",
   "app_settings": {
     "PROXY": "ON",
     "state_code": "MH",
@@ -19,28 +19,43 @@
   },
   "data": [
     {
-      "contentId": 1090542016,
+      "contentId": 1090558025,
       "video_info": {
-        "title": "Family Full House With Rohit Sharma",
-        "shortDescription": "Family Full House with Rohit Sharma features Indian cricketer Rohit Sharma making his television hosting debut on Sony TV. The family-focused game show brings competing families together for fun, survey-based trivia infused with Rohit's signature laid-back wit and humor.",
-        "longDescription": "Family Full House with Rohit Sharma features Indian cricketer Rohit Sharma making his television hosting debut on Sony TV. The family-focused game show brings competing families together for fun, survey-based trivia infused with Rohit's signature laid-back wit and humor.",
+        "title": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+        "shortDescription": "Israel Adesanya and Roman Kopylov in a blockbuster UFC Fight Night main event. Watch LIVE, only on Sony LIV. ",
+        "longDescription": "Israel Adesanya and Roman Kopylov in a blockbuster UFC Fight Night main event. Watch LIVE, only on Sony LIV. ",
         "genres": [
-          "Comedy",
-          "Game show"
+          "Fight Sports"
         ],
-        "episodeTitle": "Family Full House With Rohit Sharma"
+        "episodeTitle": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026"
       },
       "stream_info": {
         "Maximum_Video_Quality": "SDR",
-        "dai_asset_key": "https://dai.google.com/ssai/event/8-qlJLN8SS6X0gsS5u62bw/master.m3u8",
-        "broadcast_channel": "SET",
+        "dai_asset_key": "https://dai.google.com/ssai/event/ahLdkaRoSWavrsFLPU8THA/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 5",
         "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          },
           {
             "lang_code": "HIN",
             "lang_label": "Hindi"
+          },
+          {
+            "lang_code": "TAM",
+            "lang_label": "Tamil"
+          },
+          {
+            "lang_code": "TEL",
+            "lang_label": "Telugu"
+          },
+          {
+            "lang_code": "KAN",
+            "lang_label": "Kannada"
           }
         ],
-        "emfAttributes__audio_languages": "HIN",
+        "emfAttributes__audio_languages": "ENG,HIN,TAM,TEL,KAN",
         "platformVariants": {
           "assetType": "MASTER",
           "assetName": "VOD_FULL_HD",
@@ -48,9 +63,9 @@
           "audioLanguages": [
             {
               "audioId": 1,
-              "audioLanguageName": "HIN",
+              "audioLanguageName": "ENG",
               "isPreferred": true,
-              "audioLanguageLabel": "Hindi"
+              "audioLanguageLabel": "English"
             }
           ],
           "subtitlesLanguages": [],
@@ -58,41 +73,57 @@
         }
       },
       "air_dates": {
-        "contractStartDate": "05 Dec 2026, 08:55 PM",
-        "contractEndDate": "05 Dec 2026, 11:08 PM",
-        "originalAirDate": "05 Dec 2026, 08:55 PM"
+        "contractStartDate": "05 Dec 2026, 11:00 PM",
+        "contractEndDate": "06 Dec 2026, 05:00 AM",
+        "originalAirDate": "05 Dec 2026, 11:30 PM"
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000028728/179428940591995_FFH26_simulcast_10nov_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000028728/179428964961395_FFH26_simulcast_10nov_landscape_thumb.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179640746110882_UFC_Fight_Night_Adesanya_vs_kopylov_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
-        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030585/1796364424917476_FFH_5Dec_EP23_masthead_mobile_v2.jpg",
-        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000024131/1789720680187261_Signature_Masthead_Logo_NewMovie_Dated.png",
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030657/17964580930147_UFC_Fight_Night_Adesanya_vs_Kopvlov_masthead_mobile_v2_984x1182.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030657/17964580927427_UFC_Fight_Night_Adesanya_vs_Kopvlov_Masthead_Logo_LIVE.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000028728/179428964961395_FFH26_simulcast_10nov_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg"
       },
       "multiple_audio_links": [
         {
-          "language": "Hindi",
-          "lang_code": "HIN",
+          "language": "English",
+          "lang_code": "ENG",
           "data": {
             "Device_Type": "SONY_PRO_MAX",
             "message": "success",
-            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/master.m3u8",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8",
             "WIDEVINE": null,
             "STREAMING_TYPE": true,
             "audioLanguages": [
               {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
                 "audioLanguageName": "HIN",
                 "audioLanguageLabel": "Hindi"
+              },
+              {
+                "audioLanguageName": "TEL",
+                "audioLanguageLabel": "Telugu"
+              },
+              {
+                "audioLanguageName": "TAM",
+                "audioLanguageLabel": "Tamil"
+              },
+              {
+                "audioLanguageName": "KAN",
+                "audioLanguageLabel": "Kannada"
               }
             ],
             "dai_asset_key": "unavailable",
             "Maximum_Video_Quality": "SDR",
             "Maximum_Resolution": "FULL_HD",
             "trailer_url": "",
-            "systemTime": 1796486076338,
+            "systemTime": 1796492077371,
             "additionalDataJson": {
               "adServer": "GAM",
               "ad_stack": "MT-SSB",
@@ -110,8 +141,236 @@
             },
             "Status_code": 200,
             "content_type": "application/json; charset=utf-8",
-            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=256x144,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=581816,AVERAGE-BANDWIDTH=581816,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_350.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=735080,AVERAGE-BANDWIDTH=735080,CODECS=\"avc1.64001e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=939432,AVERAGE-BANDWIDTH=939432,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_700.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2267688,AVERAGE-BANDWIDTH=2267688,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2778568,AVERAGE-BANDWIDTH=2778568,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_2500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3800296,AVERAGE-BANDWIDTH=3800296,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc180512/HIN/hdntl=exp=1796572477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2022321,kbc180512,HIN,none~hmac=497f0458b0ec14c41ea397f9088201d2c088b030cce28968276e077ce9aa7f4a/master_3500.m3u8",
-            "Date": "Saturday 5th of December 2026 09:24:37 PM"
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/hdntl=exp=1796578477~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120302,UFC_UFCF0512,ENG,none~hmac=06cf3d2663f487b73980c61234b0266dff9bb49a31e98444fdf24bc313da1219/master_3000.m3u8",
+            "Date": "Saturday 5th of December 2026 11:04:38 PM"
+          }
+        },
+        {
+          "language": "Hindi",
+          "lang_code": "HIN",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              },
+              {
+                "audioLanguageName": "TEL",
+                "audioLanguageLabel": "Telugu"
+              },
+              {
+                "audioLanguageName": "TAM",
+                "audioLanguageLabel": "Tamil"
+              },
+              {
+                "audioLanguageName": "KAN",
+                "audioLanguageLabel": "Kannada"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796492078517,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/hdntl=exp=1796578478~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120307,UFC_UFCF0512,HIN,none~hmac=4fb7e5ffff9582e103e1551f750905659e2453c2c17573037430bfcc582e813d/master_3000.m3u8",
+            "Date": "Saturday 5th of December 2026 11:04:39 PM"
+          }
+        },
+        {
+          "language": "Tamil",
+          "lang_code": "TAM",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              },
+              {
+                "audioLanguageName": "TEL",
+                "audioLanguageLabel": "Telugu"
+              },
+              {
+                "audioLanguageName": "TAM",
+                "audioLanguageLabel": "Tamil"
+              },
+              {
+                "audioLanguageName": "KAN",
+                "audioLanguageLabel": "Kannada"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796492079420,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=935336,AVERAGE-BANDWIDTH=935336,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/hdntl=exp=1796578479~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120299,UFC_UFCF0512,TAM,none~hmac=ba6164b5d5bcf27c03b523351e95653e025dc44ca311710d4359da6c81721680/master_3000.m3u8",
+            "Date": "Saturday 5th of December 2026 11:04:40 PM"
+          }
+        },
+        {
+          "language": "Telugu",
+          "lang_code": "TEL",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              },
+              {
+                "audioLanguageName": "TEL",
+                "audioLanguageLabel": "Telugu"
+              },
+              {
+                "audioLanguageName": "TAM",
+                "audioLanguageLabel": "Tamil"
+              },
+              {
+                "audioLanguageName": "KAN",
+                "audioLanguageLabel": "Kannada"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796492080401,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=935336,AVERAGE-BANDWIDTH=935336,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/hdntl=exp=1796578481~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120306,UFC_UFCF0512,TEL,none~hmac=8747ea3f35068ee466136a73f0f26d094a18d768238be4d3503c6b63c2814dd6/master_3000.m3u8",
+            "Date": "Saturday 5th of December 2026 11:04:42 PM"
+          }
+        },
+        {
+          "language": "Kannada",
+          "lang_code": "KAN",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              },
+              {
+                "audioLanguageName": "TEL",
+                "audioLanguageLabel": "Telugu"
+              },
+              {
+                "audioLanguageName": "TAM",
+                "audioLanguageLabel": "Tamil"
+              },
+              {
+                "audioLanguageName": "KAN",
+                "audioLanguageLabel": "Kannada"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796492082392,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/hdntl=exp=1796578482~acl=%2f*~id=4d43998fb1dc85524103552a325682d1-1796466864077~data=hdntl,2120300,UFC_UFCF0512,KAN,none~hmac=e9ef304faf7670a93c88ad5585dc41941985d69be597b0a58fd57b52f7e94e34/master_3000.m3u8",
+            "Date": "Saturday 5th of December 2026 11:04:43 PM"
           }
         }
       ]
